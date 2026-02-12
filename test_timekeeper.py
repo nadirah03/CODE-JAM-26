@@ -1,5 +1,5 @@
 import pytest
-from pages.tests.timekeeper_page import TimeKeeperPage
+from pages.timekeeper_page import TimeKeeperPage
 
 
 def test_timer_options_displayed(driver):
